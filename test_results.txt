@@ -1,0 +1,133 @@
+Running tests...
+Testing container: map
+OK
+Test passed for: map 1000 100
+OK
+Test passed for: map 1000 500
+OK
+Test passed for: map 1000 1000
+OK
+Test passed for: map 1000 5000
+OK
+Test passed for: map 5000 100
+OK
+Test passed for: map 5000 500
+OK
+Test passed for: map 5000 1000
+OK
+Test passed for: map 5000 5000
+OK
+Test passed for: map 10000 100
+OK
+Test passed for: map 10000 500
+OK
+Test passed for: map 10000 1000
+OK
+Test passed for: map 10000 5000
+OK
+Test passed for: map 20000 100
+OK
+Test passed for: map 20000 500
+OK
+Test passed for: map 20000 1000
+OK
+Test passed for: map 20000 5000
+Testing container: set
+OK
+Test passed for: set 1000 100
+OK
+Test passed for: set 1000 500
+OK
+Test passed for: set 1000 1000
+OK
+Test passed for: set 1000 5000
+OK
+Test passed for: set 5000 100
+OK
+Test passed for: set 5000 500
+OK
+Test passed for: set 5000 1000
+OK
+Test passed for: set 5000 5000
+OK
+Test passed for: set 10000 100
+OK
+Test passed for: set 10000 500
+OK
+Test passed for: set 10000 1000
+OK
+Test passed for: set 10000 5000
+OK
+Test passed for: set 20000 100
+OK
+Test passed for: set 20000 500
+OK
+Test passed for: set 20000 1000
+OK
+Test passed for: set 20000 5000
+Testing container: multimap
+OK
+Test passed for: multimap 1000 100
+OK
+Test passed for: multimap 1000 500
+OK
+Test passed for: multimap 1000 1000
+OK
+Test passed for: multimap 1000 5000
+OK
+Test passed for: multimap 5000 100
+OK
+Test passed for: multimap 5000 500
+OK
+Test passed for: multimap 5000 1000
+OK
+Test passed for: multimap 5000 5000
+OK
+Test passed for: multimap 10000 100
+OK
+Test passed for: multimap 10000 500
+OK
+Test passed for: multimap 10000 1000
+OK
+Test passed for: multimap 10000 5000
+OK
+Test passed for: multimap 20000 100
+OK
+Test passed for: multimap 20000 500
+OK
+Test passed for: multimap 20000 1000
+OK
+Test passed for: multimap 20000 5000
+Testing container: multiset
+OK
+Test passed for: multiset 1000 100
+OK
+Test passed for: multiset 1000 500
+OK
+Test passed for: multiset 1000 1000
+OK
+Test passed for: multiset 1000 5000
+OK
+Test passed for: multiset 5000 100
+OK
+Test passed for: multiset 5000 500
+OK
+Test passed for: multiset 5000 1000
+OK
+Test passed for: multiset 5000 5000
+OK
+Test passed for: multiset 10000 100
+OK
+Test passed for: multiset 10000 500
+OK
+Test passed for: multiset 10000 1000
+OK
+Test passed for: multiset 10000 5000
+OK
+Test passed for: multiset 20000 100
+OK
+Test passed for: multiset 20000 500
+OK
+Test passed for: multiset 20000 1000
+OK
+Test passed for: multiset 20000 5000
